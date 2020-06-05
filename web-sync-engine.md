@@ -1,8 +1,8 @@
 
-![Alt text](https://g.gravizo.com/source/mark?https%3A%2F%2Fgithub.com%2Fponyatov%2FOGP%2Fwiki%2Fweb-sync-engine)
-
-```
-mark
+![Alt text](https://g.gravizo.com/source/graphviz?https%3A%2F%2Fgithub.com%2Fponyatov%2FOGP%2Fwiki%2Fweb-sync-engine)
+<details> 
+<summary></summary>
+graphviz
 digraph {
     
     subgraph cluster_Back {
@@ -19,6 +19,7 @@ digraph {
         sync -> controller [label="UI events"]
     }
 }
-mark
-```
+graphviz
+</details>
+
 
