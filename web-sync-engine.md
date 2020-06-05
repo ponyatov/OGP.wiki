@@ -1,7 +1,8 @@
-![Alt text](https://g.gravizo.com/source/custom_mark10?https://github.com/ponyatov/OGP/wiki/web-sync-engine)
-<details> 
-<summary></summary>
-custom_mark10
+
+![Alt text](https://g.gravizo.com/source/mark?https%3A%2F%2Fgithub.com%2Fponyatov%2FOGP%2Fwiki%2Fweb-sync-engine)
+
+```
+mark
 digraph {
     
     subgraph cluster_Back {
@@ -18,5 +19,6 @@ digraph {
         sync -> controller [label="UI events"]
     }
 }
-custom_mark10
-</details>
+mark
+```
+
